@@ -7,4 +7,22 @@ import { Component } from '@angular/core';
 })
 export class AppComponent {
   title = 'signup';
+  user = {
+    firstname: '',
+    lastname: '',
+    email: '',
+    contact: '',
+    age: null,
+    gender: '',
+    address: '',
+    password: '',
+    confirmPassword: ''
+  };
+
+  onSubmit(form:any) {
+    this.user = form.value;
+    console.log(this.user);
+    alert('Form submitted successfully!');
+    form.reset();
+  }
 }
